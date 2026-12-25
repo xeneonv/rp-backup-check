@@ -1,0 +1,7 @@
+$ python3 rp_backup_check.py failing-backup/
+[ERROR] mnemonic-backup.txt: file name suggests plaintext secret material; a node mnemonic belongs offline (paper/metal), never in a digital backup
+[WARN] validator_keys/keystore-1.json: keystore is world-readable; restrict permissions (chmod 600)
+[ERROR] validator_keys/keystore-broken.json: keystore JSON does not parse (corrupt backup?)
+[ERROR] validator_keys/keystore-copy.json: duplicate validator pubkey also in validator_keys/keystore-1.json (duplicate keys risk double-signing if both are loaded)
+scanned 4 files, 3 keystores, 1 unique validator pubkeys; 3 errors, 1 warnings
+exit code: 1
